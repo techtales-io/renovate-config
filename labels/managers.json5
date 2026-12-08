@@ -7,6 +7,10 @@
       addLabels: ["renovate/argocd"],
     },
     {
+      matchManagers: ["apm"],
+      addLabels: ["renovate/apm"],
+    },
+    {
       matchManagers: ["asdf"],
       addLabels: ["renovate/asdf"],
     },
