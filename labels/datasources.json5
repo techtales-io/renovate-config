@@ -19,6 +19,10 @@
       addLabels: ["renovate/git-tags"],
     },
     {
+      matchDatasources: ["github-digest"],
+      addLabels: ["renovate/github-digest"],
+    },
+    {
       matchDatasources: ["github-releases"],
       addLabels: ["renovate/github-releases"],
     },
@@ -29,6 +33,10 @@
     {
       matchDatasources: ["github-tags"],
       addLabels: ["renovate/github-tags"],
+    },
+    {
+      matchDatasources: ["gitlab-tags"],
+      addLabels: ["renovate/gitlab-tags"],
     },
     {
       matchDatasources: ["helm"],
