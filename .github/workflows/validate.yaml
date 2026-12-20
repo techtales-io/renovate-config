@@ -24,7 +24,7 @@ jobs:
     permissions:
       contents: read
     container:
-      image: ghcr.io/renovatebot/renovate@sha256:6bc7bcac5334357e4d152e90f49ea88e0a06ae93717a800a4a133693f6de7586
+      image: ghcr.io/renovatebot/renovate@sha256:6b4e5bfceade905156a45d5d4ab131dfa6bf5704c7468c540e35384c6561cefd
       options: --user 1001
     steps:
       # https://github.com/marketplace/actions/harden-runner
